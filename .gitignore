@@ -6,4 +6,3 @@ storybook-static
 .env*
 __pycache__
 .playwright*
-storybook.lock
