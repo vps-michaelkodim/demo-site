@@ -1,0 +1,110 @@
+.hero {
+    position: relative;
+    display: grid;
+    max-width: var(--page);
+    margin: 0 auto;
+    padding: clamp(1.5rem, 2.5vw, 2.5rem) var(--gutter) 0;
+    overflow: clip;
+}
+
+.text {
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    margin-bottom: 1rem;
+    font-size: var(--text-lead);
+    font-weight: 600;
+}
+
+.hero h1 {
+    max-width: 9.5em;
+    font-size: var(--text-hero);
+    letter-spacing: -0.05em;
+    line-height: 0.88;
+}
+
+.punchline {
+    position: relative;
+    width: fit-content;
+    margin-top: 1.25rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.625rem, 1.2rem + 1.8vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.1;
+}
+
+.punchline svg {
+    width: 100%;
+    margin-top: 0.125rem;
+    color: var(--color-orange);
+}
+
+.lead {
+    max-width: 33rem;
+    margin: 1rem 0 1.5rem;
+    font-size: var(--text-lead);
+}
+
+.stage {
+    position: relative;
+    width: min(112%, 38rem);
+    margin: 1.5rem -6% -4%;
+    justify-self: center;
+}
+
+.cat {
+    width: 100%;
+}
+
+.toy {
+    position: absolute;
+    top: 3%;
+    left: 2%;
+    width: 33%;
+    animation: float 5s ease-in-out infinite alternate;
+}
+
+.sticker {
+    position: absolute;
+    right: 4%;
+    bottom: 10%;
+    width: clamp(6.5rem, 26%, 11rem);
+}
+
+@media (min-width: 60rem) {
+    .hero {
+        min-height: min(52rem, calc(100svh - 9rem));
+        align-items: center;
+    }
+
+    .text {
+        grid-area: 1 / 1;
+        padding-bottom: 2.5rem;
+    }
+
+    .stage {
+        grid-area: 1 / 1;
+        align-self: end;
+        justify-self: end;
+        width: min(56%, 52rem, 92svh);
+        margin: 0 -2.5% -3.5% 0;
+    }
+
+    .hero h1 {
+        max-width: 6.4em;
+    }
+}
+
+@keyframes float {
+    from {
+        translate: 0 -4%;
+        rotate: -6deg;
+    }
+    to {
+        translate: 0 5%;
+        rotate: 8deg;
+    }
+}

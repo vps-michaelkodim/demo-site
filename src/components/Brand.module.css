@@ -1,0 +1,38 @@
+.wordmark {
+    font-family: var(--font-display);
+    font-size: clamp(1.375rem, 0.5rem + 5vw, 1.75rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+}
+
+.sticker {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 9rem;
+    aspect-ratio: 1;
+    container-type: inline-size;
+    rotate: var(--rotate);
+}
+
+.sticker > * {
+    grid-area: 1 / 1;
+}
+
+.sticker svg {
+    width: 100%;
+}
+
+.sticker p {
+    font-family: var(--font-display);
+    font-size: 19cqi;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 0.9;
+    text-align: center;
+}
+
+.sticker span {
+    display: block;
+}

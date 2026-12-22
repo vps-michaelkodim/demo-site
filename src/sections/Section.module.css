@@ -1,0 +1,16 @@
+.section {
+    max-width: var(--page);
+    margin: 0 auto;
+    padding: var(--section) var(--gutter);
+}
+
+.eyebrow {
+    margin-bottom: 1rem;
+    font-size: var(--text-lead);
+    font-weight: 600;
+}
+
+.lead {
+    max-width: 38rem;
+    font-size: var(--text-lead);
+}

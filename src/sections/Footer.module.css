@@ -1,0 +1,70 @@
+.footer {
+    padding: clamp(3rem, 6vw, 5rem) var(--gutter) 0;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    overflow: clip;
+}
+
+.footer :focus-visible {
+    outline-color: var(--color-lime);
+    box-shadow: none;
+}
+
+.top {
+    display: grid;
+    gap: 2.5rem;
+    max-width: var(--page);
+    margin: 0 auto;
+}
+
+.claim {
+    max-width: 12em;
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 0 3rem;
+}
+
+.links button {
+    min-height: 2.75rem;
+    font-weight: 600;
+}
+
+.links button:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--color-orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
+}
+
+.demo {
+    margin-top: 1rem;
+    color: #bdb8b0;
+    font-size: 0.9375rem;
+}
+
+.wordmark {
+    width: 100%;
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+    fill: var(--color-orange);
+    font-family: var(--font-display);
+    font-size: 310px;
+    font-weight: 800;
+}
+
+@media (min-width: 48rem) {
+    .top {
+        grid-template-columns: 1fr auto;
+    }
+
+    .links {
+        grid-template-columns: repeat(3, max-content);
+    }
+}

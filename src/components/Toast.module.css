@@ -1,0 +1,35 @@
+.region {
+    position: fixed;
+    inset: auto 1rem 1rem;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    width: fit-content;
+    max-width: calc(100% - 2rem);
+    margin: 0 auto;
+    border-radius: var(--radius-m);
+    background: var(--color-lime);
+}
+
+.region:has(button) {
+    padding: 0.5rem 0.75rem 0.5rem 1.5rem;
+    box-shadow: 0 0.75rem 2.5rem rgb(28 28 28 / 0.2);
+    animation: pop 350ms var(--ease);
+}
+
+.region button {
+    min-height: 2.75rem;
+    padding: 0 0.75rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25em;
+}
+
+@keyframes pop {
+    from {
+        translate: 0 150%;
+    }
+}

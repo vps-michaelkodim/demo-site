@@ -1,0 +1,110 @@
+.empty {
+    display: grid;
+    flex: 1;
+    align-content: center;
+    justify-items: start;
+    gap: 2rem;
+    padding: 1.5rem 1.5rem 6rem;
+}
+
+.empty p {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1;
+}
+
+.content {
+    display: grid;
+    flex: 1;
+    align-content: start;
+    gap: 1.5rem;
+    padding: 0.5rem 1.5rem 2rem;
+}
+
+.item {
+    display: flex;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--color-line);
+}
+
+.item:first-child {
+    padding-top: 0;
+}
+
+.thumb {
+    flex: none;
+    align-self: start;
+    width: 6rem;
+    border-radius: var(--radius-s);
+}
+
+.details {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.details h3 {
+    padding-right: 5rem;
+    font-size: 1.375rem;
+    line-height: 1.1;
+}
+
+.price {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-weight: 650;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.75rem;
+}
+
+.remove {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-right: -0.625rem;
+    border-radius: 50%;
+}
+
+.remove:hover {
+    background: var(--color-orange);
+}
+
+.coupon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.625rem 1.125rem;
+    border-radius: var(--radius-s);
+    background: var(--color-lime);
+}
+
+.footer {
+    position: sticky;
+    bottom: 0;
+    display: grid;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    border-top: 1px solid var(--color-line);
+    background: var(--color-white);
+}
+
+.footer dl {
+    margin-bottom: 0.5rem;
+}
+
+@media (max-height: 44rem) {
+    .footer {
+        position: static;
+    }
+}
