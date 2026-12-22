@@ -1,0 +1,108 @@
+.dialog {
+    padding: 0;
+    border: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    overscroll-behavior: contain;
+    scroll-padding: 7rem 0 2rem;
+}
+
+.dialog::backdrop {
+    background: rgb(28 28 28 / 0.55);
+    animation: fade 200ms;
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.bar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1rem 1rem 1.5rem;
+    background: var(--color-paper);
+}
+
+.floating {
+    background: none;
+    pointer-events: none;
+}
+
+.title {
+    font-size: 1.75rem;
+}
+
+.close {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 3rem;
+    height: 3rem;
+    margin-left: auto;
+    border-radius: 50%;
+    background: var(--color-white);
+    pointer-events: auto;
+    transition: rotate 250ms var(--ease);
+}
+
+.close:hover {
+    rotate: 90deg;
+}
+
+.modal {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+}
+
+.small {
+    width: min(34rem, calc(100% - 2 * var(--gutter)));
+    border-radius: var(--radius-l);
+    animation: rise 300ms var(--ease);
+}
+
+.drawer {
+    width: min(30rem, 100%);
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0 0 0 auto;
+    animation: slide 350ms var(--ease);
+}
+
+@media (min-width: 56rem) {
+    .modal {
+        width: min(68rem, calc(100% - 2 * var(--gutter)));
+        height: auto;
+        max-height: calc(100dvh - 3rem);
+        border-radius: var(--radius-l);
+        animation: rise 300ms var(--ease);
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        translate: 0 2rem;
+    }
+}
+
+@keyframes slide {
+    from {
+        translate: 100% 0;
+    }
+}

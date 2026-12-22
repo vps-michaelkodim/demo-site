@@ -1,0 +1,50 @@
+.marquee {
+    position: relative;
+    z-index: 3;
+    background: var(--color-lime);
+    overflow: hidden;
+}
+
+.track {
+    display: flex;
+    width: max-content;
+    animation: run 60s linear infinite;
+}
+
+.track p {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 2rem 1rem 0;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.marquee button {
+    position: absolute;
+    top: 50%;
+    right: 0.75rem;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    translate: 0 -50%;
+}
+
+@keyframes run {
+    to {
+        translate: -50% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee button {
+        display: none;
+    }
+}

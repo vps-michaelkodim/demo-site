@@ -1,0 +1,30 @@
+.stepper {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 100vmax;
+    box-shadow: inset 0 0 0 2px var(--color-ink);
+}
+
+.stepper button {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+}
+
+.stepper button:hover:not(:disabled) {
+    background: var(--color-lime);
+}
+
+.stepper button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.stepper output {
+    min-width: 1.75rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 650;
+    text-align: center;
+}

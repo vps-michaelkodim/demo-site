@@ -1,0 +1,55 @@
+.newsletter {
+    display: grid;
+    padding: clamp(3.5rem, 7vw, 6.5rem) max(var(--gutter), (100% - var(--page)) / 2 + var(--gutter)) 0;
+    background: var(--color-lavender);
+    overflow: clip;
+}
+
+.lead {
+    max-width: 30rem;
+    margin: 1.25rem 0 2rem;
+    font-size: var(--text-lead);
+}
+
+.text form {
+    max-width: 34rem;
+}
+
+.note {
+    margin-top: 0.75rem;
+    font-size: 0.9375rem;
+}
+
+.success {
+    min-height: 2rem;
+    margin-top: 0.75rem;
+    font-size: var(--text-lead);
+    font-weight: 700;
+}
+
+.cat {
+    align-self: end;
+    justify-self: center;
+    width: min(100%, 40rem);
+    margin: 2rem 0 -5%;
+}
+
+.cat img {
+    width: 100%;
+}
+
+@media (min-width: 60rem) {
+    .newsletter {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+    }
+
+    .text {
+        padding-bottom: clamp(3.5rem, 7vw, 6.5rem);
+    }
+
+    .cat {
+        margin-top: 0;
+        margin-bottom: -5%;
+    }
+}

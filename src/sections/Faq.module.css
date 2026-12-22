@@ -1,0 +1,52 @@
+.layout {
+    display: grid;
+    gap: 2.5rem;
+}
+
+.entry {
+    border-bottom: 2px solid var(--color-ink);
+}
+
+.entry summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.25rem 0;
+    font-size: var(--text-lead);
+    font-weight: 650;
+    line-height: 1.3;
+    list-style: none;
+    cursor: pointer;
+}
+
+.entry summary::-webkit-details-marker {
+    display: none;
+}
+
+.entry svg {
+    flex: none;
+    transition: rotate 250ms var(--ease);
+}
+
+.entry[open] svg {
+    rotate: 45deg;
+}
+
+.entry p {
+    max-width: 38rem;
+    padding: 0 3rem 1.5rem 0;
+}
+
+@media (min-width: 60rem) {
+    .layout {
+        grid-template-columns: 1fr 1.25fr;
+        gap: 5rem;
+    }
+
+    .layout > :first-child {
+        position: sticky;
+        top: 7rem;
+        align-self: start;
+    }
+}

@@ -1,0 +1,41 @@
+import { ColorItem, ColorPalette, Meta, Typeset } from "@storybook/addon-docs/blocks";
+
+import { COLORS } from "../data/products";
+
+<Meta title="Grundlagen/Farben und Typografie" />
+
+# Farben und Typografie
+
+## Markenfarben
+
+Auf farbigen Flächen steht immer dunkle Schrift. Primäre Buttons sind dunkel mit heller Schrift.
+
+<ColorPalette>
+    <ColorItem title="--color-paper" subtitle="Seitenhintergrund" colors={{ "Off-White": "#F8F6F0" }} />
+    <ColorItem title="--color-orange" subtitle="Primärfarbe und Highlight" colors={{ Orange: "#FF572F" }} />
+    <ColorItem title="--color-lavender" subtitle="Sekundärflächen" colors={{ Lavendel: "#C9B8FF" }} />
+    <ColorItem title="--color-lime" subtitle="Sticker und Akzente" colors={{ Lime: "#DDFC65" }} />
+    <ColorItem title="--color-ink" subtitle="Text und primäre Buttons" colors={{ "Fast Schwarz": "#1C1C1C" }} />
+</ColorPalette>
+
+## Filamentfarben
+
+Diese fünf Farben gibt es für jedes Produkt.
+
+<ColorPalette>
+    {Object.entries(COLORS).map(([id, color]) => (
+        <ColorItem key={id} title={color.name} subtitle={id} colors={[color.value]} />
+    ))}
+</ColorPalette>
+
+## Bricolage Grotesque ExtraBold
+
+Für Headlines, Produktnamen und Sticker.
+
+<Typeset fontFamily="Bricolage Grotesque Variable" fontWeight={800} fontSizes={[88, 56, 34, 24]} sampleText="Für Katzen, die schon alles haben." />
+
+## DM Sans
+
+Für Fließtext, Preise und Bedienelemente.
+
+<Typeset fontFamily="DM Sans Variable" fontWeight={400} fontSizes={[22, 17, 15]} sampleText="Mit Liebe entworfen und Schicht für Schicht in Österreich gedruckt." />
