@@ -1,0 +1,175 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--paper);
+    transition: transform 0.18s ease;
+}
+
+.hidden:not(:focus-within) {
+    transform: translateY(-100%);
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    height: 64px;
+}
+
+.logo {
+    flex: none;
+    width: 128px;
+    color: var(--forest);
+}
+
+.nav,
+.inquiry {
+    display: none !important;
+}
+
+.tools {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.saved {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 44px;
+    height: 48px;
+    padding-inline: 8px;
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.savedLabel {
+    display: none;
+}
+
+.saved:hover .savedLabel {
+    text-decoration: underline;
+}
+
+.count {
+    min-width: 24px;
+    padding: 0 7px;
+    border-radius: 12px;
+    background: var(--sage);
+    color: var(--forest);
+    font: 600 14px/24px var(--font);
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.menuButton {
+    --dextinity-icon-button-icon-size: 26px;
+    color: var(--ink) !important;
+    width: 48px !important;
+    height: 48px !important;
+}
+
+.mobileNav {
+    display: flex;
+    flex-direction: column;
+}
+
+.split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mobileLink {
+    display: block;
+    flex: 1;
+    padding-block: 12px;
+    font: var(--h3);
+    text-decoration: none;
+}
+
+.mobileLink[aria-current="page"],
+.models a[aria-current="page"] {
+    color: var(--forest);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+.models {
+    padding-bottom: 12px;
+}
+
+.models a {
+    display: block;
+    padding: 10px 0 10px 16px;
+    text-decoration: none;
+}
+
+.mobileInquiry {
+    margin-top: 24px;
+}
+
+@media (min-width: 1100px) {
+    .bar {
+        height: 80px;
+        gap: 24px;
+    }
+
+    .logo {
+        width: 164px;
+    }
+
+    .nav {
+        display: flex !important;
+        gap: 32px;
+    }
+
+    .navLink {
+        position: relative;
+        padding-block: 12px;
+        font-size: 16px;
+        font-weight: 500;
+        text-decoration: none;
+    }
+
+    .navLink::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 6px;
+        height: 2px;
+        background: var(--forest);
+        scale: 0 1;
+        transition: scale 0.18s ease;
+    }
+
+    .navLink:hover::after,
+    .navLink[aria-current="page"]::after {
+        scale: 1;
+    }
+
+    .navLink[aria-current="page"] {
+        color: var(--forest);
+        font-weight: 600;
+    }
+
+    .tools {
+        gap: 16px;
+    }
+
+    .savedLabel {
+        display: inline;
+    }
+
+    .inquiry {
+        display: inline-flex !important;
+    }
+
+    .menuButton {
+        display: none !important;
+    }
+}

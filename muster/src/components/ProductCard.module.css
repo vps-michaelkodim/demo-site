@@ -1,0 +1,92 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.media {
+    position: relative;
+}
+
+.room {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+}
+
+@media (hover: hover) {
+    .link:hover .room {
+        opacity: 1;
+    }
+}
+
+.name {
+    margin-top: 18px;
+    font: var(--h3);
+}
+
+.link:hover .name {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+.benefit {
+    margin-top: 4px;
+    color: var(--muted);
+}
+
+.facts {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    font: var(--label);
+    font-variant-numeric: tabular-nums;
+}
+
+.facts li:not(:last-child)::after {
+    content: "·";
+    padding-inline: 6px;
+}
+
+.price {
+    margin-top: 10px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.actions {
+    display: flex;
+    gap: 8px 20px;
+    margin-top: auto;
+    padding-top: 6px;
+}
+
+.actions button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--forest);
+    font: 500 15px/20px var(--font);
+    cursor: pointer;
+}
+
+.actions button:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+.actions button[aria-pressed="true"] {
+    margin-inline: -10px;
+    padding-inline: 10px;
+    border-radius: 4px;
+    background: var(--sage);
+}

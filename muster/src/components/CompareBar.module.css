@@ -1,0 +1,34 @@
+.bar {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    border-top: 1px solid var(--line);
+    background: var(--white);
+}
+
+.inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px 24px;
+    padding-block: 10px;
+}
+
+.names {
+    display: block;
+    color: var(--muted);
+    font: var(--label);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+@media (max-width: 767px) {
+    .names {
+        display: none;
+    }
+}

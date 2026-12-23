@@ -1,0 +1,41 @@
+.root {
+    display: grid;
+    gap: 28px;
+}
+
+.legend {
+    padding: 0 0 8px;
+    font: 600 14px/20px var(--font);
+}
+
+.sizes {
+    width: 100%;
+    font-variant-numeric: tabular-nums;
+}
+
+.extras {
+    display: grid;
+    gap: 4px;
+}
+
+.extras > div {
+    min-height: 40px;
+}
+
+.seats legend {
+    padding: 4px 0;
+}
+
+.seatList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+}
+
+.seatList > * {
+    min-height: 32px;
+}
+
+.all {
+    margin-left: -10px;
+}
