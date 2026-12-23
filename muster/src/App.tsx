@@ -3,8 +3,10 @@ import { useEffect, useRef } from "react";
 import { Route, Routes, useLocation, useNavigationType } from "react-router";
 
 import styles from "./App.module.css";
+import { Chatbot } from "./components/Chatbot";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
+import { CHATBOT } from "./lib/chatbot";
 import { StoreProvider } from "./lib/store";
 import { About } from "./pages/About";
 import { Catalog } from "./pages/Catalog";
@@ -63,6 +65,7 @@ export function App() {
                     </Routes>
                 </main>
                 <Footer />
+                {CHATBOT && <Chatbot config={CHATBOT} />}
             </StoreProvider>
         </Theme>
     );

@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
+import { ChatLauncher } from "../components/Chatbot";
 import { Footer } from "../components/Footer";
 import { Header } from "../components/Header";
 import { productById } from "../data/products";
@@ -17,3 +18,4 @@ export const KopfMerkliste: Story = {
     render: () => <Header />,
 };
 export const Fuss: Story = { name: "Fußbereich", render: () => <Footer /> };
+export const ChatKnopf: Story = { name: "Chat öffnen", parameters: { layout: "padded" }, render: () => <ChatLauncher /> };
