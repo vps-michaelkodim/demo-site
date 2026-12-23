@@ -1,0 +1,27 @@
+import { ColorItem, ColorPalette, Meta, Typeset } from "@storybook/addon-docs/blocks";
+
+<Meta title="Grundlagen/Farben und Typografie" />
+
+# Farben und Typografie
+
+## Farben
+
+Waldgrün trägt Marke und Hauptaktionen. Ziegelrot kommt sparsam vor: für Maßlinien, Schrittnummern, Fokus und Fehler.
+
+<ColorPalette>
+    <ColorItem title="--paper" subtitle="Seitenhintergrund" colors={{ "Off-White": "#FAFCFA" }} />
+    <ColorItem title="--white" subtitle="Felder und Flächen auf Salbei" colors={{ Weiß: "#FFFFFF" }} />
+    <ColorItem title="--sage" subtitle="Ruhige Abschnitte, Auswahl" colors={{ Salbei: "#E2EBE3" }} />
+    <ColorItem title="--forest" subtitle="Marke, Buttons, Links" colors={{ Waldgrün: "#184C3A", Hover: "#103629" }} />
+    <ColorItem title="--clay" subtitle="Maße, Fokus, Fehler" colors={{ Ziegelrot: "#AD3F24" }} />
+    <ColorItem title="--ink" subtitle="Text" colors={{ Text: "#202820", Gedämpft: "#515D54" }} />
+    <ColorItem title="--line" subtitle="Trennlinien und Feldränder" colors={{ Linie: "#D8DFD9", Feldrand: "#66756B" }} />
+</ColorPalette>
+
+## Manrope
+
+Für Überschriften, Fließtext und Bedienelemente. Maße und Preise stehen in Tabellenziffern.
+
+<Typeset fontFamily="Manrope Variable" fontWeight={600} fontSizes={[64, 40, 26]} sampleText="Ein Tisch ist der Anfang." />
+
+<Typeset fontFamily="Manrope Variable" fontWeight={400} fontSizes={[21, 18, 14]} sampleText="110 oder 130 cm breit, 60 cm tief." />

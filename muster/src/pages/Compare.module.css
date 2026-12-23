@@ -1,0 +1,9 @@
+.root {
+    display: grid;
+    gap: 24px;
+    padding-block: 24px var(--chapter);
+}
+
+.add {
+    max-width: 360px;
+}

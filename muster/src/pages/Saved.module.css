@@ -1,0 +1,81 @@
+.root {
+    display: grid;
+    gap: 24px;
+    padding-block: 24px var(--chapter);
+}
+
+.list {
+    border-top: 1px solid var(--line);
+}
+
+.item {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 16px var(--gutter);
+    padding-block: 24px;
+    border-bottom: 1px solid var(--line);
+}
+
+.text h2 {
+    font: var(--h3);
+}
+
+.text h2 a {
+    text-decoration: none;
+}
+
+.text h2 a:hover {
+    text-decoration: underline;
+}
+
+.text > p {
+    margin-top: 6px;
+}
+
+.price {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.actions {
+    display: flex;
+    gap: 24px;
+}
+
+.actions a,
+.actions button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--forest);
+    font: 500 16px/20px var(--font);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+}
+
+.quantity {
+    grid-column: 2;
+    max-width: 140px;
+}
+
+.end {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+@media (min-width: 768px) {
+    .item {
+        grid-template-columns: 220px 1fr 140px;
+        gap: 32px;
+    }
+
+    .quantity {
+        grid-column: auto;
+    }
+}

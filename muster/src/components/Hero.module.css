@@ -1,0 +1,37 @@
+.crumbs {
+    padding-block: 24px 20px;
+}
+
+.hero {
+    row-gap: 24px;
+    padding-bottom: calc(var(--chapter) / 2);
+}
+
+.image {
+    margin-top: 16px;
+}
+
+@media (min-width: 768px) {
+    .title {
+        grid-column: 1 / span 4;
+    }
+
+    .text {
+        grid-column: 5 / -1;
+    }
+}
+
+@media (min-width: 1200px) {
+    .title {
+        grid-column: 1 / span 6;
+    }
+
+    .text {
+        grid-column: 7 / -1;
+        padding-top: 10px;
+    }
+
+    .image {
+        margin-top: 32px;
+    }
+}

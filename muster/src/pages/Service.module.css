@@ -1,0 +1,158 @@
+.heading {
+    margin-bottom: 32px;
+}
+
+.three {
+    display: grid;
+    gap: 32px var(--gutter);
+}
+
+.three > li {
+    display: grid;
+    align-content: start;
+    gap: 10px;
+    padding-top: 20px;
+    border-top: 1px solid var(--control);
+}
+
+.hint {
+    color: var(--muted);
+    font: var(--label);
+}
+
+.after {
+    padding-top: 24px;
+}
+
+.steps {
+    counter-reset: step;
+}
+
+.steps > li {
+    counter-increment: step;
+}
+
+.steps > li::before {
+    content: counter(step);
+    color: var(--clay);
+    font: 600 18px/24px var(--font);
+}
+
+.sage {
+    margin-block: calc(var(--chapter) / 2);
+    padding-block: var(--chapter);
+    background: var(--sage);
+}
+
+.intro {
+    margin-top: 16px;
+}
+
+.two {
+    display: grid;
+    gap: 48px var(--gutter);
+    padding-block: 32px;
+}
+
+.two svg[role="img"] {
+    width: 100%;
+    background: var(--paper);
+    padding: 12px;
+}
+
+.two figcaption {
+    display: grid;
+    gap: 8px;
+    justify-items: start;
+    padding-top: 20px;
+}
+
+.faq {
+    row-gap: 24px;
+}
+
+.faq details {
+    border-top: 1px solid var(--control);
+}
+
+.faq details:last-child {
+    border-bottom: 1px solid var(--control);
+}
+
+.faq summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    padding-block: 18px;
+    font-weight: 600;
+    list-style: none;
+    cursor: pointer;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: "+";
+    color: var(--forest);
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.faq details[open] summary::after {
+    content: "–";
+}
+
+.faq details p {
+    padding-bottom: 22px;
+}
+
+.chapter {
+    row-gap: 24px;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .two {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .faq h2 {
+        grid-column: 1 / span 3;
+    }
+
+    .faq > div {
+        grid-column: 4 / -1;
+    }
+
+    .chapterImage {
+        grid-column: 1 / span 4;
+    }
+
+    .chapterText {
+        grid-column: 5 / -1;
+    }
+}
+
+@media (min-width: 1200px) {
+    .faq h2 {
+        grid-column: 1 / span 5;
+    }
+
+    .faq > div {
+        grid-column: 6 / -1;
+    }
+
+    .chapterImage {
+        grid-column: 1 / span 7;
+    }
+
+    .chapterText {
+        grid-column: 9 / -1;
+    }
+}

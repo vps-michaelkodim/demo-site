@@ -1,0 +1,20 @@
+const PATHS = [
+    "M0 82V2H154V82H132V24H88V82H66V24H22V82Z",
+    "M182 82V2H203L228 44L253 2H274V82H254V39L232 74H224L202 39V82Z",
+    "M282 20H302V54Q302 66 312 66Q323 66 323 53V20H343V82H324V75Q317 84 305 84Q282 84 282 59Z",
+    "M349 65L367 61Q370 69 380 69Q389 69 389 64Q389 60 376 58Q351 54 351 38Q351 18 378 18Q401 18 406 35L388 39Q386 32 377 32Q369 32 369 37Q369 41 382 43Q408 47 408 63Q408 84 379 84Q354 84 349 65Z",
+    "M417 4H437V20H449V37H437V58Q437 68 449 65V81Q417 89 417 61V37H410V20H417Z",
+    "M515 57H473Q475 68 487 68Q495 68 499 62L515 68Q507 84 486 84C441 84 442 18 485 18Q518 18 515 57ZM473 45H496C495 31 475 31 473 45Z",
+    "M521 82V20H539V29Q546 17 562 19V39Q541 37 541 54V82Z",
+];
+
+/** Word and figure mark. It takes the text color, so it also works on the green areas. */
+export function Logo({ className }: { className?: string }) {
+    return (
+        <svg className={className} viewBox="0 0 562 84" role="img" aria-label="Muster" fill="currentColor" fillRule="evenodd">
+            {PATHS.map((d) => (
+                <path key={d} d={d} />
+            ))}
+        </svg>
+    );
+}

@@ -1,0 +1,70 @@
+.root {
+    min-width: 0;
+}
+
+.stage {
+    position: relative;
+}
+
+.previous,
+.next {
+    position: absolute;
+    bottom: 12px;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--paper);
+    color: var(--forest);
+    cursor: pointer;
+}
+
+.previous {
+    right: 68px;
+}
+
+.next {
+    right: 12px;
+}
+
+.previous:hover,
+.next:hover {
+    background: var(--sage);
+}
+
+.bar {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px 24px;
+    padding-top: 8px;
+}
+
+.thumbs {
+    display: flex;
+    gap: 20px;
+}
+
+.thumbs button {
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: none;
+    color: var(--muted);
+    font: 500 15px/20px var(--font);
+    cursor: pointer;
+}
+
+.thumbs button:hover {
+    color: var(--ink);
+}
+
+.thumbs button[aria-pressed="true"] {
+    border-color: var(--forest);
+    color: var(--forest);
+    font-weight: 600;
+}

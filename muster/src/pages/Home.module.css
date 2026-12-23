@@ -1,0 +1,199 @@
+.hero {
+    row-gap: 32px;
+    padding-block: 24px calc(var(--chapter) / 2);
+}
+
+.display {
+    font: var(--display);
+    letter-spacing: -0.035em;
+}
+
+.heroImage figcaption,
+.materialImage figcaption {
+    padding-top: 12px;
+}
+
+.headRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 32px;
+    margin-bottom: 32px;
+}
+
+.uses {
+    display: grid;
+    gap: 40px var(--gutter);
+}
+
+.use {
+    display: block;
+    text-decoration: none;
+}
+
+.use h3 {
+    margin-top: 18px;
+}
+
+.use p {
+    margin-top: 6px;
+    color: var(--muted);
+}
+
+.use:hover h3 {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+.focus,
+.material,
+.planningInner {
+    row-gap: 32px;
+    align-items: center;
+}
+
+.drawing {
+    width: 100%;
+    max-width: 440px;
+    padding-block: 16px 8px;
+}
+
+.rent {
+    margin-block: calc(var(--chapter) / 2);
+    background: var(--forest);
+    color: var(--paper);
+}
+
+.rentText {
+    row-gap: 16px;
+    padding-block: 16px 56px;
+}
+
+.woodList {
+    width: 100%;
+    border-top: 1px solid var(--line);
+}
+
+.woodList li {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--line);
+    font-weight: 600;
+}
+
+.planning {
+    margin-top: calc(var(--chapter) / 2);
+    padding-block: var(--chapter);
+    background: var(--sage);
+}
+
+@media (max-width: 767px) {
+    .heroImage > div {
+        --ratio: 4 / 3 !important;
+    }
+
+    .rentImage {
+        --ratio: 4 / 3 !important;
+    }
+}
+
+@media (min-width: 768px) {
+    .uses {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .focusImage {
+        grid-column: 1 / span 4;
+    }
+
+    .focusText {
+        grid-column: 5 / -1;
+    }
+
+    .materialText,
+    .planningText {
+        grid-column: 1 / span 4;
+    }
+
+    .materialImage,
+    .planningImage {
+        grid-column: 5 / -1;
+    }
+
+    .rentText {
+        padding-block: 20px var(--chapter);
+    }
+
+    .rentCaption {
+        margin-bottom: 32px;
+    }
+
+    .rentText h2 {
+        grid-column: 1 / span 4;
+    }
+
+    .rentCopy {
+        grid-column: 5 / -1;
+    }
+
+    .rentImage {
+        max-height: 78vh;
+    }
+}
+
+@media (min-width: 1100px) {
+    .hero {
+        align-items: center;
+        padding-top: 32px;
+    }
+
+    .heroText {
+        grid-column: 1 / span 5;
+        gap: 32px;
+    }
+
+    .heroImage {
+        grid-column: 6 / -1;
+        margin-right: calc(-1 * var(--margin));
+    }
+}
+
+@media (min-width: 1100px) and (max-width: 1199px) {
+    .hero {
+        --columns: 12;
+    }
+}
+
+@media (min-width: 1200px) {
+    .focusImage {
+        grid-column: 1 / span 6;
+    }
+
+    .focusText {
+        grid-column: 8 / -1;
+    }
+
+    .materialText {
+        grid-column: 1 / span 5;
+    }
+
+    .materialImage {
+        grid-column: 7 / -1;
+    }
+
+    .rentText h2 {
+        grid-column: 1 / span 6;
+    }
+
+    .rentCopy {
+        grid-column: 8 / -1;
+    }
+
+    .planningText {
+        grid-column: 1 / span 5;
+    }
+
+    .planningImage {
+        grid-column: 7 / -1;
+    }
+}

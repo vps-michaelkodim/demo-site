@@ -4,6 +4,8 @@
 
 A one-page demo shop for fictional 3D-printed cat toys, with a Storybook for all components. The interface is in German (Austria). Nothing is sold, sent, or stored on a server.
 
+The repository also contains a second, independent demo: the desk website in [`muster`](muster/README.md).
+
 ## Development
 
 Requires Node.js 22 or later.

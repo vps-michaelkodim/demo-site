@@ -1,0 +1,56 @@
+.root {
+    display: grid;
+    gap: 32px var(--gutter);
+    padding: 24px;
+    background: var(--white);
+}
+
+.input {
+    max-width: 260px;
+}
+
+.result {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.sum {
+    font: var(--h3);
+    font-variant-numeric: tabular-nums;
+}
+
+.islands {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.island {
+    display: grid;
+    grid-template-columns: 26px 26px;
+    gap: 3px;
+}
+
+.taken,
+.free {
+    height: 20px;
+    border: 1.5px solid var(--forest);
+}
+
+.taken {
+    background: var(--forest);
+}
+
+.free {
+    border-style: dashed;
+}
+
+@media (min-width: 768px) {
+    .root {
+        grid-template-columns: 1fr 2fr;
+        padding: 40px;
+    }
+}
