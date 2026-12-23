@@ -1,0 +1,46 @@
+.root {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 25;
+}
+
+/* Keeps the comparison bar at the lower edge usable. */
+.root[data-raised] {
+    bottom: 96px;
+}
+
+.launcher {
+    box-shadow: 0 6px 20px rgb(32 40 32 / 0.22);
+}
+
+.panel {
+    width: 400px;
+}
+
+.panel[hidden] {
+    display: none;
+}
+
+.root[data-raised]:has(.panel:not([hidden])) {
+    bottom: 24px;
+}
+
+@media (max-width: 599px) {
+    .root {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    .root[data-raised] {
+        bottom: 112px;
+    }
+
+    .root:has(.panel:not([hidden])) {
+        inset: 0;
+    }
+
+    .panel {
+        width: 100%;
+    }
+}

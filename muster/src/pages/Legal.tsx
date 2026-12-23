@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { ButtonLink } from "../components/ButtonLink";
 import { Crumbs } from "../components/Crumbs";
 import { Page } from "../components/Page";
+import { CHATBOT } from "../lib/chatbot";
 import styles from "./Legal.module.css";
 
 function Legal({ title, children }: { title: string; children: ReactNode }) {
@@ -37,6 +38,12 @@ export function Privacy() {
             <h2>Was diese Demo speichert</h2>
             <p>Merkliste, Vergleich und Beispielanfragen liegen nur im Speicher Ihres Browsers. Sie werden nicht übertragen. Über die Browsereinstellungen können Sie sie jederzeit löschen.</p>
             <p>Bitte verwenden Sie im Anfrageformular nur Beispieldaten.</p>
+            {CHATBOT && (
+                <>
+                    <h2>KI-Chatbot</h2>
+                    <p>Der Chatbot wird erst geladen, wenn Sie ihn öffnen. Ihre Nachrichten gehen dann an den AI Hub, der die Antworten erstellt. Geben Sie dort keine vertraulichen Daten ein.</p>
+                </>
+            )}
             <Placeholder>Vollständige Datenschutzerklärung ergänzen, bevor die Website öffentlich genutzt wird.</Placeholder>
         </Legal>
     );
