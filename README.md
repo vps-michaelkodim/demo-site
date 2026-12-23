@@ -1,5 +1,7 @@
 # PAWLAB demo shop
 
+![The PAWLAB shop on a laptop and two phones, surrounded by 3D-printed cat toys and an orange cat](docs/title.jpg)
+
 A one-page demo shop for fictional 3D-printed cat toys, with a Storybook for all components. The interface is in German (Austria). Nothing is sold, sent, or stored on a server.
 
 ## Development
